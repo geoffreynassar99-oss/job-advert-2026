@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Review - Margaret</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Initial loading screen - looks like a professional job site */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .loading-screen {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .loading-content {
+            max-width: 800px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .loading-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .loading-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .company-logo {
+            font-size: 3rem;
+            margin-bottom: 30px;
+            color: white;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            margin-top: 30px;
+            overflow: hidden;
+        }
+        
+        .progress {
+            width: 0%;
+            height: 100%;
+            background: white;
+            animation: loadProgress 3s ease-in-out forwards;
+        }
+        
+        @keyframes loadProgress {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+        
+        /* Hidden Valentine content */
+        .valentine-content {
+            display: none;
+        }
+        
+        /* Actual Valentine page styles */
+        .valentine-container {
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .valentine-box {
+            max-width: 900px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+            overflow: hidden;
+            border: 8px solid #e63946;
+        }
+        
+        .valentine-header {
+            background: linear-gradient(to right, #e63946, #ff4d6d);
+            padding: 50px;
+            text-align: center;
+            color: white;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+        
+        .valentine-header h1 {
+            font-size: 3rem;
+            font-family: 'Brush Script MT', cursive;
+            margin-bottom: 20px;
+        }
+        
+        .heart {
+            animation: heartbeat 1.5s infinite;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen (Looks like professional site) -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="company-logo">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <h1>Career Opportunity Review Portal</h1>
+            <p>Loading confidential offer details for: <strong>Margaret</strong></p>
+            <p>Position: Special Assignment Coordinator</p>
+            <p>Reference: V-2026-0214</p>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.9rem;">
+                <i class="fas fa-lock"></i> Secure Connection Established
+            </p>
+        </div>
+    </div>
+    
+    <!-- Actual Valentine Page (Hidden initially) -->
+    <div class="valentine-content" id="valentineContent">
+        <div class="valentine-container">
+            <div class="valentine-box">
+                <div class="valentine-header">
+                    <h1><i class="fas fa-heart heart"></i> To My Dearest Margaret <i class="fas fa-heart heart"></i></h1>
+                    <h2>A Valentine's Proposal From Your <span style="color:#ffcc00;">MR BDE</span></h2>
+                </div>
+                
+                <div style="padding: 50px; text-align: center;">
+                    <div style="font-size: 1.4rem; line-height: 1.8; color: #444; margin-bottom: 40px; text-align: left; padding: 30px; background: #fff5f7; border-radius: 15px; border-left: 5px solid #e63946;">
+                        <p>My beautiful <span style="color:#e63946; font-weight:bold;">Margaret</span>,</p>
+                        <p>From that magical December day when our paths crossed, you've illuminated my life with joy, positivity, laughter, and a love I never knew existed. Every moment with you feels like a blessing.</p>
+                        <p>This Valentine's Day, I want to ask you the most important question of my life...</p>
+                        
+                        <div style="font-style: italic; color: #e63946; margin: 25px 0; padding: 20px; background: rgba(255, 228, 230, 0.6); border-radius: 10px; text-align: center;">
+                            "I saw that you were perfect, and so I loved you. Then I saw that you were not perfect and I loved you even more."
+                        </div>
+                        
+                        <p style="text-align: center; margin-top: 25px;">
+                            With all my heart,<br>
+                            <span style="color: #ff4d6d; font-weight: bold; font-family: 'Courier New', monospace; background: linear-gradient(to right, #ffafbd, #ffc3a0); padding: 8px 20px; border-radius: 10px; display: inline-block; margin-top: 10px;">Your MR BDE</span>
+                        </p>
+                    </div>
+                    
+                    <div style="margin: 50px 0;">
+                        <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+                            <button class="btn yes-btn" id="yesBtn" style="padding: 20px 50px; font-size: 1.7rem; background: linear-gradient(to right, #e63946, #ff4d6d); color: white; border: none; border-radius: 60px; cursor: pointer; font-weight: bold; box-shadow: 0 8px 20px rgba(0,0,0,0.15);">
+                                YES! I'LL BE YOUR VALENTINE <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="btn no-btn" id="noBtn" style="padding: 20px 50px; font-size: 1.7rem; background: #f8f9fa; color: #555; border: 4px solid #ddd; border-radius: 60px; cursor: pointer; font-weight: bold; box-shadow: 0 8px 20px rgba(0,0,0,0.1);">
+                                Maybe Later...
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div id="responseSection" class="hidden" style="background: linear-gradient(135deg, #fff5f7, #ffe5e9); padding: 40px; border-radius: 20px; border: 4px solid #ff9eb5; margin-top: 30px;">
+                        <h3 style="color: #e63946; font-size: 2.5rem; margin-bottom: 25px; font-family: 'Brush Script MT', cursive;">
+                            <i class="fas fa-heart heart"></i> You've Made Me The Happiest Man Alive! <i class="fas fa-heart heart"></i>
+                        </h3>
+                        
+                        <p style="font-size: 1.4rem; line-height: 1.8; color: #444; margin-bottom: 20px;">
+                            My darling <span style="color:#e63946; font-weight:bold;">Margaret</span>,
+                        </p>
+                        
+                        <p style="font-size: 1.4rem; line-height: 1.8; color: #444; margin-bottom: 20px;">
+                            My heart is overflowing with joy! You saying YES means everything to me. I promise to cherish you, honor you, and love you more deeply with each passing day.
+                        </p>
+                        
+                        <div style="background: linear-gradient(to right, #ffe5e9, #ffd6dd); padding: 25px; border-radius: 15px; margin: 30px 0; border: 3px dashed #ff758f; text-align: center;">
+                            <p style="font-size: 1.8rem; color: #e63946; font-weight: bold;">
+                                <i class="fas fa-calendar-alt"></i> Our Valentine's Celebration:
+                            </p>
+                            <p style="font-size: 1.8rem; color: #e63946; font-weight: bold;">
+                                <i class="fas fa-map-marker-alt"></i> Let's meet in Dar from
+                            </p>
+                            <p style="font-size: 2rem; color: #e63946; font-weight: bold; margin-top: 10px;">
+                                <i class="fas fa-heart"></i> 13th to 16th February 2026
+                            </p>
+                        </div>
+                        
+                        <p style="font-size: 1.4rem; line-height: 1.8; color: #444; margin-bottom: 20px;">
+                            I've planned something truly special for us - four unforgettable days filled with romance, adventure, and beautiful new memories. This will be the celebration our love deserves.
+                        </p>
+                        
+                        <div style="text-align: center; margin-top: 30px;">
+                            <p style="font-size: 1.6rem;">
+                                Forever and Always Yours,
+                            </p>
+                            <span style="color: #ff4d6d; font-weight: bold; font-family: 'Courier New', monospace; background: linear-gradient(to right, #ffafbd, #ffc3a0); padding: 10px 25px; border-radius: 10px; font-size: 2rem; display: inline-block; margin-top: 15px;">
+                                Your MR BDE ❤️
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 50px; padding: 25px; background: #f8f9fa; border-radius: 10px; border-top: 2px solid #ff9eb5; text-align: center; color: #777; font-style: italic;">
+                        <p>Created with endless love <i class="fas fa-heart" style="color:#e63946;"></i> by MR BDE for the most amazing woman - Margaret</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px;">Our love story continues... February 13-16, 2026 in Dar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Show loading screen for 4 seconds, then reveal Valentine page
+        setTimeout(function() {
+            document.getElementById('loadingScreen').style.display = 'none';
+            document.getElementById('valentineContent').style.display = 'block';
+            
+            // Create floating hearts
+            const heartsContainer = document.createElement('div');
+            heartsContainer.style.position = 'fixed';
+            heartsContainer.style.width = '100%';
+            heartsContainer.style.height = '100%';
+            heartsContainer.style.top = '0';
+            heartsContainer.style.left = '0';
+            heartsContainer.style.pointerEvents = 'none';
+            heartsContainer.style.zIndex = '0';
+            document.body.appendChild(heartsContainer);
+            
+            for (let i = 0; i < 30; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '<i class="fas fa-heart"></i>';
+                heart.style.position = 'absolute';
+                heart.style.color = 'rgba(230, 57, 70, 0.2)';
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+                heart.style.animation = `float ${Math.random() * 8 + 6}s infinite linear`;
+                heartsContainer.appendChild(heart);
+            }
+            
+            // Add CSS for floating animation
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes float {
+                    0% { transform: translateY(100vh) rotate(0deg); }
+                    100% { transform: translateY(-100px) rotate(360deg); }
+                }
+            `;
+            document.head.appendChild(style);
+            
+            // Valentine page functionality
+            const yesBtn = document.getElementById('yesBtn');
+            const noBtn = document.getElementById('noBtn');
+            const responseSection = document.getElementById('responseSection');
+            
+            yesBtn.addEventListener('click', function() {
+                responseSection.classList.remove('hidden');
+                yesBtn.style.display = 'none';
+                noBtn.style.display = 'none';
+                
+                // Celebration hearts
+                for (let i = 0; i < 50; i++) {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '<i class="fas fa-heart"></i>';
+                    heart.style.position = 'fixed';
+                    heart.style.color = '#e63946';
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.fontSize = (Math.random() * 30 + 20) + 'px';
+                    heart.style.zIndex = '1000';
+                    heart.style.animation = `float ${Math.random() * 3 + 2}s linear`;
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => heart.remove(), 5000);
+                }
+                
+                responseSection.scrollIntoView({ behavior: 'smooth' });
+                document.title = "She Said YES! ❤️ - Margaret & MR BDE";
+            });
+            
+            noBtn.addEventListener('mouseover', function() {
+                const texts = ["Are you sure?", "Think again!", "I'll be sad!", "Pretty please?", "Say yes!"];
+                noBtn.textContent = texts[Math.floor(Math.random() * texts.length)] + " 😢";
+                
+                const x = Math.max(20, Math.random() * (window.innerWidth - noBtn.offsetWidth - 40));
+                const y = Math.max(20, Math.random() * (window.innerHeight - noBtn.offsetHeight - 40));
+                
+                noBtn.style.position = 'fixed';
+                noBtn.style.left = x + 'px';
+                noBtn.style.top = y + 'px';
+            });
+            
+            noBtn.addEventListener('click', function() {
+                alert("Remember our December memories? 💖 Please say yes!");
+            });
+            
+        }, 4000);
+    </script>
+</body>
+</html>
